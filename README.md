@@ -29,10 +29,6 @@
 │   ├── robot/                       # 机器人模型
 │   ├── objects/                     # 物体模型
 │   └── aligned/                     # 对齐的资源
-├── 代码分解/                         # 模块化代码
-│   ├── environment_initialization.py # 环境初始化模块
-│   ├── simple_test.py              # 简单测试脚本
-│   └── README_环境初始化.md         # 环境初始化文档
 └── README.md                        # 项目说明
 ```
 
